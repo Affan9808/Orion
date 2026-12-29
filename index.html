@@ -731,7 +731,7 @@
 <script>
 /* App size on phones: 1 = full, smaller = more compact */
 (function(){var SIZE=0.9;
-if(matchMedia('(pointer: coarse)').matches&&(matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches||/\.github\.io$/.test(location.hostname)))document.documentElement.style.zoom=SIZE;})();
+if(matchMedia('(pointer: coarse)').matches&&(matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches||/\.github\.io$/.test(location.hostname))){var v=document.querySelector('meta[name="viewport"]');if(v)v.setAttribute('content','width=device-width, initial-scale='+SIZE+', minimum-scale='+SIZE+', maximum-scale='+SIZE+', viewport-fit=cover');}})();
 </script>
 </head>
 <body>
