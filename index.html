@@ -728,6 +728,11 @@
   .mizan-lock--seal .mizan-lock__dots--error .mizan-lock__dot--filled { color: #f87171; filter: drop-shadow(0 0 5px rgba(248,113,113,0.8)); }
   .mizan-lock--seal .mizan-lock__dots--error .mizan-lock__dot--filled::before, .mizan-lock--seal .mizan-lock__dots--error .mizan-lock__dot--filled::after { background: rgba(248,113,113,0.45); }
 </style>
+<script>
+/* App size on phones: 1 = full, smaller = more compact */
+(function(){var SIZE=0.9;
+if(matchMedia('(pointer: coarse)').matches&&(matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches||/\.github\.io$/.test(location.hostname)))document.documentElement.style.zoom=SIZE;})();
+</script>
 </head>
 <body>
   <div id="root"></div>
